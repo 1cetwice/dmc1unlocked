@@ -16,11 +16,12 @@ Here's a list of all the things the Cheat Engine table can do:
 4. Change Dante's size
 5. Third-person camera
 6. Quickswitch weapons
-7. Random weapon Start
-8. DT colors
-9. PS2 fixes by BassOmegaX and Chrislink
-10. PS2 USA mode (20% more damage)
-11. Model Swaps
+7. Lock-on switch (right stick)
+8. Random weapon Start
+9. DT colors
+10. PS2 fixes by BassOmegaX and Chrislink
+11. PS2 USA mode (20% more damage)
+12. Model Swaps
     -Nelo character
     -Nelo sword
     -Nelo DT
